@@ -1,0 +1,34 @@
+# Compiled Java output (IntelliJ build output folder and javac output)
+out/
+bin/
+*.class
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# Build tools (in case Maven or Gradle is added later)
+target/
+build/
+.gradle/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
